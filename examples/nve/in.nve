@@ -1,6 +1,6 @@
 # ============================================
 # LAMMPS Input Script: LLM-105 Relax (0 K) + NVE (300 K start)
-# Model: ft_modelB_llm105-42k_tag2_omc25_stress_corrected_20260807
+# Model: fine-tuned Model D (OMC25)
 # Supercell: 2x1x2 (304 atoms)
 # Purpose: stability test — run until simulation breaks or walltime
 # ============================================
@@ -13,7 +13,7 @@ read_data       llm105_uc_std.data
 replicate       2 1 2
 
 pair_style      allegro
-pair_coeff      * * /project2/branicio_73/dantasqu/crucible/deployed_models/ft_modelB_llm105-42k_tag2_omc25_stress_corrected_20260807_gpu.nequip.pth C H N O
+pair_coeff      * * /PATH/TO/finetuned_model_d_omc25_llm105.nequip.pth C H N O
 
 mass            1 12.011   # C
 mass            2 1.008    # H

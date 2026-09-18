@@ -32,6 +32,10 @@ The **[latest release](https://github.com/dantasqu/llm105-allegro-potentials/rel
 
 All model files use the `.nequip.pth` format.
 
+## License
+
+This repository is licensed under the [Apache License 2.0](LICENSE).
+
 ## Model naming
 
 The filename identifies the model family, displayed model identity, and conditioning tag:
